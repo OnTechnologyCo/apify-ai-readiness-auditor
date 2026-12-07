@@ -1,0 +1,16 @@
+{
+  "name": "apify-ai-readiness-auditor",
+  "version": "1.0.0",
+  "description": "Apify Store Pay-Per-Event Actor & MCP Tool: AI Search (GEO), llms.txt, AI Crawler robots.txt, Schema.org JSON-LD & Agent Discovery Auditor.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js",
+    "test": "node test/test_auditor.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

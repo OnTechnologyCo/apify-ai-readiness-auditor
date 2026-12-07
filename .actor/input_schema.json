@@ -1,0 +1,32 @@
+{
+  "title": "AI Search & Agent-Readiness Auditor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Website URLs",
+      "type": "array",
+      "description": "List of website URLs to audit for GEO, AI crawlers, llms.txt, Schema.org JSON-LD, and MCP/agent discovery.",
+      "editor": "stringList",
+      "prefill": [
+        "https://ontechnologyco.github.io/figma-agentspec-pro/",
+        "https://ontechnologyco.github.io/soltail-radar/"
+      ]
+    },
+    "generateLlmsTxt": {
+      "title": "Generate Ready-to-Deploy llms.txt Draft",
+      "type": "boolean",
+      "description": "Automatically synthesize a clean llms.txt draft from each site's title, description, headings, and internal links.",
+      "default": true
+    },
+    "timeoutMs": {
+      "title": "HTTP Timeout (ms)",
+      "type": "integer",
+      "description": "Request timeout per endpoint in milliseconds (2000–15000).",
+      "default": 8000,
+      "minimum": 2000,
+      "maximum": 15000
+    }
+  },
+  "required": ["urls"]
+}

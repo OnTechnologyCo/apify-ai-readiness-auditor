@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-search-agent-readiness-auditor",
+  "title": "AI Search & Agent-Readiness Auditor (GEO, llms.txt, AI Bots, Schema, MCP)",
+  "description": "Audit any website for AI search (ChatGPT, Perplexity, Claude, Gemini) and AI agent readiness: robots.txt AI crawler access, llms.txt, .well-known/agent.json, Schema.org JSON-LD, 0-100 GEO score, fix checklist, and auto-generated llms.txt draft. Pay-Per-Event, ultra-fast, zero proxies.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}
