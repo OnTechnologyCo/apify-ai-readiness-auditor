@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "AI Search & Agent-Readiness Audit Output",
+  "properties": {
+    "auditResults": {
+      "type": "string",
+      "title": "Website AI-Readiness Audit Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
